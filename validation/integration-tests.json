@@ -1,0 +1,82 @@
+{
+  "passed": 19,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "SDL3 nativo carga y enumera",
+      "passed": true
+    },
+    {
+      "name": "ABI x64 SDL VirtualJoystickDesc",
+      "passed": true
+    },
+    {
+      "name": "Joystick SDL virtual con ejes, botones y cruceta",
+      "passed": true
+    },
+    {
+      "name": "SDL \u2192 fuente \u2192 perfil: entrada real del backend",
+      "passed": true
+    },
+    {
+      "name": "ViGEmBus crea un Xbox 360 visible por XInput",
+      "passed": true
+    },
+    {
+      "name": "SDL \u2192 perfil \u2192 ViGEm \u2192 XInput: botones, ejes y gatillo",
+      "passed": true
+    },
+    {
+      "name": "Nova SDL6 \u2192 XInput: izquierdo independiente",
+      "passed": true
+    },
+    {
+      "name": "Nova SDL6 \u2192 XInput: derecho independiente",
+      "passed": true
+    },
+    {
+      "name": "Neutralizar libera todos los controles Xbox",
+      "passed": true
+    },
+    {
+      "name": "Desconexi\u00F3n elimina la salida XInput",
+      "passed": true
+    },
+    {
+      "name": "SDL desconexi\u00F3n detectada por la fuente",
+      "passed": true
+    },
+    {
+      "name": "Motor: detecci\u00F3n de dos fuentes, sin tomar mandos f\u00EDsicos",
+      "passed": true
+    },
+    {
+      "name": "Motor: dos fuentes combinadas en una salida Xbox",
+      "passed": true
+    },
+    {
+      "name": "Motor: pausar desconecta salidas y conserva detecci\u00F3n",
+      "passed": true
+    },
+    {
+      "name": "Motor: reanudar recrea una sola salida",
+      "passed": true
+    },
+    {
+      "name": "Motor: desconectar un miembro libera sus botones",
+      "passed": true
+    },
+    {
+      "name": "Motor: desconexi\u00F3n total elimina la salida y las fuentes",
+      "passed": true
+    },
+    {
+      "name": "Motor: salida ViGEm excluida, sin realimentaci\u00F3n",
+      "passed": true
+    },
+    {
+      "name": "Motor: seis fuentes simult\u00E1neas sin l\u00EDmite de cuatro entradas",
+      "passed": true
+    }
+  ]
+}

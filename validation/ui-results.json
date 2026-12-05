@@ -1,0 +1,1490 @@
+[
+  {
+    "check": "TRELLIS original model",
+    "result": {
+      "loaded": true,
+      "meshes": 1,
+      "triangles": 1507888
+    },
+    "passed": true
+  },
+  {
+    "check": "Layout",
+    "page": "controllers",
+    "width": 1320,
+    "result": {
+      "bodyOverflow": false,
+      "clips": [],
+      "viewport": 1320
+    },
+    "passed": true
+  },
+  {
+    "check": "Layout",
+    "page": "profiles",
+    "width": 1320,
+    "result": {
+      "bodyOverflow": false,
+      "clips": [],
+      "viewport": 1320
+    },
+    "passed": true
+  },
+  {
+    "check": "Layout",
+    "page": "input",
+    "width": 1320,
+    "result": {
+      "bodyOverflow": false,
+      "clips": [],
+      "viewport": 1320
+    },
+    "passed": true
+  },
+  {
+    "check": "Layout",
+    "page": "settings",
+    "width": 1320,
+    "result": {
+      "bodyOverflow": false,
+      "clips": [],
+      "viewport": 1320
+    },
+    "passed": true
+  },
+  {
+    "check": "Layout",
+    "page": "logs",
+    "width": 1320,
+    "result": {
+      "bodyOverflow": false,
+      "clips": [],
+      "viewport": 1320
+    },
+    "passed": true
+  },
+  {
+    "check": "Layout",
+    "page": "controllers",
+    "width": 1000,
+    "result": {
+      "bodyOverflow": false,
+      "clips": [],
+      "viewport": 1000
+    },
+    "passed": true
+  },
+  {
+    "check": "Layout",
+    "page": "profiles",
+    "width": 1000,
+    "result": {
+      "bodyOverflow": false,
+      "clips": [],
+      "viewport": 1000
+    },
+    "passed": true
+  },
+  {
+    "check": "Layout",
+    "page": "input",
+    "width": 1000,
+    "result": {
+      "bodyOverflow": false,
+      "clips": [],
+      "viewport": 1000
+    },
+    "passed": true
+  },
+  {
+    "check": "Layout",
+    "page": "settings",
+    "width": 1000,
+    "result": {
+      "bodyOverflow": false,
+      "clips": [],
+      "viewport": 1000
+    },
+    "passed": true
+  },
+  {
+    "check": "Layout",
+    "page": "logs",
+    "width": 1000,
+    "result": {
+      "bodyOverflow": false,
+      "clips": [],
+      "viewport": 1000
+    },
+    "passed": true
+  },
+  {
+    "check": "Layout",
+    "page": "controllers",
+    "width": 900,
+    "result": {
+      "bodyOverflow": false,
+      "clips": [],
+      "viewport": 900
+    },
+    "passed": true
+  },
+  {
+    "check": "Layout",
+    "page": "profiles",
+    "width": 900,
+    "result": {
+      "bodyOverflow": false,
+      "clips": [],
+      "viewport": 900
+    },
+    "passed": true
+  },
+  {
+    "check": "Layout",
+    "page": "input",
+    "width": 900,
+    "result": {
+      "bodyOverflow": false,
+      "clips": [],
+      "viewport": 900
+    },
+    "passed": true
+  },
+  {
+    "check": "Layout",
+    "page": "settings",
+    "width": 900,
+    "result": {
+      "bodyOverflow": false,
+      "clips": [],
+      "viewport": 900
+    },
+    "passed": true
+  },
+  {
+    "check": "Layout",
+    "page": "logs",
+    "width": 900,
+    "result": {
+      "bodyOverflow": false,
+      "clips": [],
+      "viewport": 900
+    },
+    "passed": true
+  },
+  {
+    "check": "Language switches UI and tray without changing editor or settings drafts",
+    "language": "es",
+    "result": {
+      "draft": true,
+      "label": "Ajustes",
+      "language": "es",
+      "motion": [
+        "Desactivado",
+        "Izquierdo",
+        "Derecho"
+      ],
+      "name": "Mandos",
+      "select": "es"
+    },
+    "passed": true
+  },
+  {
+    "check": "Language switches UI and tray without changing editor or settings drafts",
+    "language": "en",
+    "result": {
+      "draft": true,
+      "label": "Settings",
+      "language": "en",
+      "motion": [
+        "Desactivado",
+        "Izquierdo",
+        "Derecho"
+      ],
+      "name": "Mandos",
+      "select": "en"
+    },
+    "passed": true
+  },
+  {
+    "check": "Language switches UI and tray without changing editor or settings drafts",
+    "language": "fr",
+    "result": {
+      "draft": true,
+      "label": "Param\u00E8tres",
+      "language": "fr",
+      "motion": [
+        "Desactivado",
+        "Izquierdo",
+        "Derecho"
+      ],
+      "name": "Mandos",
+      "select": "fr"
+    },
+    "passed": true
+  },
+  {
+    "check": "Language switches UI and tray without changing editor or settings drafts",
+    "language": "de",
+    "result": {
+      "draft": true,
+      "label": "Einstellungen",
+      "language": "de",
+      "motion": [
+        "Desactivado",
+        "Izquierdo",
+        "Derecho"
+      ],
+      "name": "Mandos",
+      "select": "de"
+    },
+    "passed": true
+  },
+  {
+    "check": "Language switches UI and tray without changing editor or settings drafts",
+    "language": "it",
+    "result": {
+      "draft": true,
+      "label": "Impostazioni",
+      "language": "it",
+      "motion": [
+        "Desactivado",
+        "Izquierdo",
+        "Derecho"
+      ],
+      "name": "Mandos",
+      "select": "it"
+    },
+    "passed": true
+  },
+  {
+    "check": "Language switches UI and tray without changing editor or settings drafts",
+    "language": "pt",
+    "result": {
+      "draft": true,
+      "label": "Configura\u00E7\u00F5es",
+      "language": "pt",
+      "motion": [
+        "Desactivado",
+        "Izquierdo",
+        "Derecho"
+      ],
+      "name": "Mandos",
+      "select": "pt"
+    },
+    "passed": true
+  },
+  {
+    "check": "Language switches UI and tray without changing editor or settings drafts",
+    "language": "ru",
+    "result": {
+      "draft": true,
+      "label": "\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438",
+      "language": "ru",
+      "motion": [
+        "Desactivado",
+        "Izquierdo",
+        "Derecho"
+      ],
+      "name": "Mandos",
+      "select": "ru"
+    },
+    "passed": true
+  },
+  {
+    "check": "Language switches UI and tray without changing editor or settings drafts",
+    "language": "zh-CN",
+    "result": {
+      "draft": true,
+      "label": "\u8BBE\u7F6E",
+      "language": "zh-CN",
+      "motion": [
+        "Desactivado",
+        "Izquierdo",
+        "Derecho"
+      ],
+      "name": "Mandos",
+      "select": "zh-CN"
+    },
+    "passed": true
+  },
+  {
+    "check": "Language switches UI and tray without changing editor or settings drafts",
+    "language": "ja",
+    "result": {
+      "draft": true,
+      "label": "\u8A2D\u5B9A",
+      "language": "ja",
+      "motion": [
+        "Desactivado",
+        "Izquierdo",
+        "Derecho"
+      ],
+      "name": "Mandos",
+      "select": "ja"
+    },
+    "passed": true
+  },
+  {
+    "check": "Language switches UI and tray without changing editor or settings drafts",
+    "language": "ko",
+    "result": {
+      "draft": true,
+      "label": "\uC124\uC815",
+      "language": "ko",
+      "motion": [
+        "Desactivado",
+        "Izquierdo",
+        "Derecho"
+      ],
+      "name": "Mandos",
+      "select": "ko"
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "es",
+    "width": 1320,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "es",
+    "width": 1320,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "es",
+    "width": 1320,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "es",
+    "width": 1320,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "es",
+    "width": 1320,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "es",
+    "width": 900,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "es",
+    "width": 900,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "es",
+    "width": 900,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "es",
+    "width": 900,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "es",
+    "width": 900,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "en",
+    "width": 1320,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "en",
+    "width": 1320,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "en",
+    "width": 1320,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "en",
+    "width": 1320,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "en",
+    "width": 1320,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "en",
+    "width": 900,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "en",
+    "width": 900,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "en",
+    "width": 900,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "en",
+    "width": 900,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "en",
+    "width": 900,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "fr",
+    "width": 1320,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "fr",
+    "width": 1320,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "fr",
+    "width": 1320,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "fr",
+    "width": 1320,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "fr",
+    "width": 1320,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "fr",
+    "width": 900,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "fr",
+    "width": 900,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "fr",
+    "width": 900,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "fr",
+    "width": 900,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "fr",
+    "width": 900,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "de",
+    "width": 1320,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "de",
+    "width": 1320,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "de",
+    "width": 1320,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "de",
+    "width": 1320,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "de",
+    "width": 1320,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "de",
+    "width": 900,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "de",
+    "width": 900,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "de",
+    "width": 900,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "de",
+    "width": 900,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "de",
+    "width": 900,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "it",
+    "width": 1320,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "it",
+    "width": 1320,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "it",
+    "width": 1320,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "it",
+    "width": 1320,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "it",
+    "width": 1320,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "it",
+    "width": 900,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "it",
+    "width": 900,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "it",
+    "width": 900,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "it",
+    "width": 900,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "it",
+    "width": 900,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "pt",
+    "width": 1320,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "pt",
+    "width": 1320,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "pt",
+    "width": 1320,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "pt",
+    "width": 1320,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "pt",
+    "width": 1320,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "pt",
+    "width": 900,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "pt",
+    "width": 900,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "pt",
+    "width": 900,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "pt",
+    "width": 900,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "pt",
+    "width": 900,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ru",
+    "width": 1320,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ru",
+    "width": 1320,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ru",
+    "width": 1320,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ru",
+    "width": 1320,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ru",
+    "width": 1320,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ru",
+    "width": 900,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ru",
+    "width": 900,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ru",
+    "width": 900,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ru",
+    "width": 900,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ru",
+    "width": 900,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "zh-CN",
+    "width": 1320,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "zh-CN",
+    "width": 1320,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "zh-CN",
+    "width": 1320,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "zh-CN",
+    "width": 1320,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "zh-CN",
+    "width": 1320,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "zh-CN",
+    "width": 900,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "zh-CN",
+    "width": 900,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "zh-CN",
+    "width": 900,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "zh-CN",
+    "width": 900,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "zh-CN",
+    "width": 900,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ja",
+    "width": 1320,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ja",
+    "width": 1320,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ja",
+    "width": 1320,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ja",
+    "width": 1320,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ja",
+    "width": 1320,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ja",
+    "width": 900,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ja",
+    "width": 900,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ja",
+    "width": 900,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ja",
+    "width": 900,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ja",
+    "width": 900,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ko",
+    "width": 1320,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ko",
+    "width": 1320,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ko",
+    "width": 1320,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ko",
+    "width": 1320,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ko",
+    "width": 1320,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ko",
+    "width": 900,
+    "page": "controllers",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ko",
+    "width": 900,
+    "page": "profiles",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ko",
+    "width": 900,
+    "page": "input",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ko",
+    "width": 900,
+    "page": "settings",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Localized layout",
+    "language": "ko",
+    "width": 900,
+    "page": "logs",
+    "result": {
+      "clips": [],
+      "overflow": false
+    },
+    "passed": true
+  },
+  {
+    "check": "Only Any2XInput branding and functional headings",
+    "result": {
+      "extra": false,
+      "sunset": false,
+      "title": "Any2XInput"
+    },
+    "passed": true
+  },
+  {
+    "check": "Canal de entrada r\u00E1pido sin cola de estados antiguos",
+    "result": {
+      "fps": 59.8503740648379,
+      "p95AgeMs": 17,
+      "painted": 96,
+      "received": 97,
+      "unpainted": 1
+    },
+    "passed": true
+  },
+  {
+    "check": "Vista: mover solo el stick izquierdo",
+    "result": {
+      "lx": 31.2,
+      "ly": 23.4,
+      "rx": 0,
+      "ry": 0
+    },
+    "passed": true
+  },
+  {
+    "check": "Vista: mover solo el stick derecho",
+    "result": {
+      "lx": 0,
+      "ly": 0,
+      "rx": -19.5,
+      "ry": -29.25
+    },
+    "passed": true
+  },
+  {
+    "check": "Cerrar con mando conectado oculta la ventana y conserva motor y tray",
+    "passed": true
+  }
+]

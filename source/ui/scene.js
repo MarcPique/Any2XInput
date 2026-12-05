@@ -1,0 +1,13 @@
+import * as THREE from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const host=document.querySelector('#scene');
+try{
+const renderer=new THREE.WebGLRenderer({alpha:true,antialias:true,powerPreference:'low-power'});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.35;host.appendChild(renderer.domElement);
+const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(32,1,.01,100);camera.position.set(0,.13,3.3);camera.lookAt(0,0,0);const pmrem=new THREE.PMREMGenerator(renderer);const env=pmrem.fromScene(new RoomEnvironment(),.04);scene.environment=env.texture;
+scene.add(new THREE.HemisphereLight(0xffd5d0,0x472039,2));const key=new THREE.DirectionalLight(0xffdcbe,4);key.position.set(-2,3,4);scene.add(key);const rim=new THREE.DirectionalLight(0xff5b9b,2);rim.position.set(2,1,1);scene.add(rim);const root=new THREE.Group();scene.add(root);
+function render(){const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();renderer.render(scene,camera)}
+new ResizeObserver(render).observe(host);
+new GLTFLoader().load('./controller.glb',gltf=>{const model=gltf.scene;const box=new THREE.Box3().setFromObject(model);const center=box.getCenter(new THREE.Vector3()),size=box.getSize(new THREE.Vector3());model.position.sub(center);const normalizer=new THREE.Group();normalizer.add(model);normalizer.scale.setScalar(2.15/Math.max(size.x,size.y,size.z));root.add(normalizer);root.rotation.set(-.08,-.12,-.08);window.gxiModelInfo={loaded:true,meshes:0,triangles:0};model.traverse(o=>{if(o.isMesh){window.gxiModelInfo.meshes++;window.gxiModelInfo.triangles+=(o.geometry.index?.count||o.geometry.attributes.position.count)/3;}});render();},undefined,error=>{document.querySelector('#modelCredit').textContent='Modelo 3D no disponible';window.chrome?.webview?.postMessage({action:'uiError',text:'Modelo 3D: '+error.message});});
+host.addEventListener('pointermove',e=>{const r=host.getBoundingClientRect();root.rotation.y=(e.clientX-r.left)/r.width*.5-.25;root.rotation.x=(e.clientY-r.top)/r.height*.18-.13;render();});host.addEventListener('pointerleave',()=>{root.rotation.set(-.08,-.12,-.08);render()});document.addEventListener('click',()=>requestAnimationFrame(render));render();
+}catch(e){document.querySelector('#modelCredit').textContent='Modelo 3D no disponible';window.chrome?.webview?.postMessage({action:'uiError',text:e.message});}

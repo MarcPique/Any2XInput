@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+.vs/
+app/
+artifacts/
+*.user
+*.zip
+*.sha256
+WebView*/

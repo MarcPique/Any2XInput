@@ -1,0 +1,25 @@
+{
+  "created": "2026-12-05",
+  "project": "Any2XInput",
+  "design": "Original pink, orange and purple controller illustration and app icon; no GTA logos or game assets.",
+  "reference": {
+    "tool": "OpenAI image generation",
+    "description": "Original ergonomic controller with a peach/coral/orange shell and dark controls. No logos or text."
+  },
+  "model": {
+    "file": "source/ui/controller.glb",
+    "generator": "TRELLIS Studio 3.17.0 / trellis2",
+    "seed": 42,
+    "resolution": 512,
+    "profile": "game_d",
+    "texture_method": "trellis",
+    "triangles": 1507888,
+    "role": "Decorative illustration. Not a scan of the selected controller. Not intended for printing."
+  },
+  "code_reference": {
+    "repository": "https://github.com/MarcPique/MoveWindows",
+    "commit": "e61069d82c4b7d821ddee422b4ff1673a494eae5",
+    "license": "MIT",
+    "scope": "Core and HID libraries, with local nullable annotations and logger path adjustments."
+  }
+}

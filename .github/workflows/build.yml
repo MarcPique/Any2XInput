@@ -1,0 +1,26 @@
+name: Windows build
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - name: Build portable Windows app
+        shell: pwsh
+        run: ./build.ps1
+      - name: Run regression tests
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force artifacts | Out-Null
+          $result = Join-Path $PWD 'artifacts/self-tests.json'
+          $process = Start-Process ./app/Any2XInput.exe -ArgumentList @('--self-test', $result) -Wait -PassThru -WindowStyle Hidden
+          if ($process.ExitCode -ne 0) { throw 'Regression tests failed' }
+          $checks = Get-Content $result -Raw | ConvertFrom-Json
+          if ($checks.failed -ne 0) { throw 'Regression checks failed' }

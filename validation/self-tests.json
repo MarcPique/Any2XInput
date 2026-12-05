@@ -1,0 +1,178 @@
+{
+  "passed": 43,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Language catalogs: identical complete key sets for ten languages",
+      "passed": true
+    },
+    {
+      "name": "Language validation and settings roundtrip preserve user data",
+      "passed": true
+    },
+    {
+      "name": "Input neutral al perder datos",
+      "passed": true
+    },
+    {
+      "name": "Xbox: extremos firmados exactos",
+      "passed": true
+    },
+    {
+      "name": "Zona muerta radial y reescalado",
+      "passed": true
+    },
+    {
+      "name": "Diagonal limitada a radio 1",
+      "passed": true
+    },
+    {
+      "name": "Botones f\u00EDsicos y entradas ausentes",
+      "passed": true
+    },
+    {
+      "name": "Gatillo anal\u00F3gico y semiejes",
+      "passed": true
+    },
+    {
+      "name": "Remapeo can\u00F3nico y desactivar bot\u00F3n",
+      "passed": true
+    },
+    {
+      "name": "Etiquetas Nintendo",
+      "passed": true
+    },
+    {
+      "name": "Inversi\u00F3n de ambos sticks",
+      "passed": true
+    },
+    {
+      "name": "Entradas no v\u00E1lidas rechazadas",
+      "passed": true
+    },
+    {
+      "name": "Esquema de asignaciones admitidas",
+      "passed": true
+    },
+    {
+      "name": "Cruceta opuesta neutralizada",
+      "passed": true
+    },
+    {
+      "name": "Combinaci\u00F3n dual: botones, sticks y gatillos",
+      "passed": true
+    },
+    {
+      "name": "Combinaci\u00F3n dual: cruceta contradictoria",
+      "passed": true
+    },
+    {
+      "name": "Move ZCM1: botones y gatillo medio",
+      "passed": true
+    },
+    {
+      "name": "Move ZCM2: gatillo y sensor firmado",
+      "passed": true
+    },
+    {
+      "name": "Move: informes incompletos y desconocidos",
+      "passed": true
+    },
+    {
+      "name": "Move: bater\u00EDa por rangos, carga y desconocida",
+      "passed": true
+    },
+    {
+      "name": "Move: centrado de inclinaci\u00F3n",
+      "passed": true
+    },
+    {
+      "name": "Nova Android: huecos de botones y gatillos",
+      "passed": true
+    },
+    {
+      "name": "Nova SDL6: mover el izquierdo no mueve el derecho",
+      "passed": true
+    },
+    {
+      "name": "Nova SDL6: mover el derecho no mueve el izquierdo",
+      "passed": true
+    },
+    {
+      "name": "Nova SDL6: muestra f\u00EDsica capturada coincide con WinMM",
+      "passed": true
+    },
+    {
+      "name": "Nova WinMM4 mantiene sus cuatro ejes originales",
+      "passed": true
+    },
+    {
+      "name": "Telemetr\u00EDa separa entrada f\u00EDsica y salida del perfil",
+      "passed": true
+    },
+    {
+      "name": "Telemetr\u00EDa neutraliza fuentes sin datos vivos",
+      "passed": true
+    },
+    {
+      "name": "Clonar perfil conserva reglas y a\u00EDsla cambios",
+      "passed": true
+    },
+    {
+      "name": "Persistencia JSON: grupos y asignaciones",
+      "passed": true
+    },
+    {
+      "name": "LED por mando: color y brillo persistentes",
+      "passed": true
+    },
+    {
+      "name": "Nova: respuesta vac\u00EDa no crea una conexi\u00F3n falsa",
+      "passed": true
+    },
+    {
+      "name": "Nombre comercial de GameSir aunque SDL devuelva n\u00FAmeros",
+      "passed": true
+    },
+    {
+      "name": "Mandos desconocidos no muestran identificadores como nombre",
+      "passed": true
+    },
+    {
+      "name": "Nombres 8BitDo, Backbone, Stadia y Luna",
+      "passed": true
+    },
+    {
+      "name": "Nombres de Switch 2 y DualSense Edge",
+      "passed": true
+    },
+    {
+      "name": "Tipos volante, HOTAS, arcade e instrumentos",
+      "passed": true
+    },
+    {
+      "name": "Nombre \u00FAtil del fabricante se conserva",
+      "passed": true
+    },
+    {
+      "name": "Nombre personalizado persistente e independiente",
+      "passed": true
+    },
+    {
+      "name": "Perfiles base de volante, HOTAS y arcade disponibles",
+      "passed": true
+    },
+    {
+      "name": "Cerrar con mandos mantiene el motor en segundo plano",
+      "passed": true
+    },
+    {
+      "name": "Cerrar sin mandos depende de la preferencia de bandeja",
+      "passed": true
+    },
+    {
+      "name": "Salir expl\u00EDcito y apagado de Windows terminan la aplicaci\u00F3n",
+      "passed": true
+    }
+  ]
+}
